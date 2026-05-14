@@ -1,21 +1,18 @@
 # Tensile Test Machine
+An open-source, lab-safe tensile testing machine
+for teaching aid, developed at Cape Breton University.
  
-One-line description. e.g.: "An open-source, lab-safe tensile testing machine
-for polymer test specimens, developed at Cape Breton University."
- 
-![Hero photo](docs/build/photos/hero.jpg)
+![Hero photo](docs/photos/hero.jpeg)
  
 ## Quick links
-- I want to **learn** about the machine → docs/operating/
+- Want to **learn** about the machine → docs/operating/
 - Drawings (PDF) → cad/drawings/
-- Firmware source → firmware/ttm-controller/
+- Firmware source → firmware/
  
 ## Specs
-- Max load:        XXX N
-- Max crosshead:   XXX mm
-- Crosshead speed: XXX mm/min, programmable
-- Specimen std:    ISO 527-2-1BA (others supported with grip change)
-- Data output:     CSV over USB serial @ 115200 baud
+- Max load:        3000 N
+- Max crosshead:   250 mm
+- Crosshead speed: 5-50 mm/min, programmable
  
 ## Acknowledgements
 This project is a derivative of CNC Kitchen's Open-Pull
