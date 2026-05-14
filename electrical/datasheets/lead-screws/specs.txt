@@ -1,0 +1,2 @@
+diameter -> 10mm
+pitch -> 2mm
